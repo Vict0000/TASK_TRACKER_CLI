@@ -21,7 +21,7 @@ Provide step-by-step setup commands.
 
 ```bash
 # Clone the repository
-git clone https://github.com
+git clone https://github.com/Vict0000/TASK_TRACKER_CLI
 
 # Navigate into the directory
 cd TASK_TRACKER_CLI
@@ -39,3 +39,4 @@ npm task-cli <command>
 
 ## 📄 License
 Free to use, edit, and update
+This is a Project from Roadmap.sh https://roadmap.sh/projects/task-tracker
